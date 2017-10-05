@@ -1,0 +1,2 @@
+## Introduction
+Sandpolis needs to be able to keep track of many different types of information for many different instances. To do this, the concept of a profile is used. A `Profile` is a data structure that contains information related to a particular client, viewer, or server instance. Sensibly, the three types are called `ClientProfile`, `ViewerProfile`, and `ServerProfile`.
